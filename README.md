@@ -1,9 +1,12 @@
 # Workday Jobs Scraper & Global Careers API (v2.1)
 
-**Fast, zero-browser Go Workday careers scraper, 371K+ job global search index, and Streamable HTTP MCP server across 2,687 live Workday portals (1,471 verified employers on `myworkdayjobs.com` & `myworkdaysite.com`) — plus keyless Cross-ATS fallback for Oracle Cloud HCM, Eightfold, and 12 additional ATS platforms.**
+[![yun87457-web/workday-jobs-scraper-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/workday-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/workday-jobs-scraper-mcp)
+
+**Fast, zero-browser Go Workday careers scraper, 372K+ job global search index, and Streamable HTTP MCP server across 2,687 live Workday portals (1,472 verified employers on `myworkdayjobs.com` & `myworkdaysite.com`) — plus keyless Cross-ATS fallback for Oracle Cloud HCM, Eightfold, and 12 additional ATS platforms.**
 
 - **Run on Apify Store:** https://apify.com/spiky_closet/workday-jobs-scraper
-- **Live $0 Employer Coverage Checker (1,471 Employers · 2,687 Portals):** https://yun87457-web.github.io/workday-jobs-scraper-mcp/
+- **Run on RapidAPI Hub (REST):** https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api
+- **Live $0 Employer Coverage Checker (1,472 Employers · 2,687 Portals):** https://yun87457-web.github.io/workday-jobs-scraper-mcp/
 - **GitHub & MCP Docs:** https://github.com/yun87457-web/workday-jobs-scraper-mcp
 - **Pricing:** **$1.00 / 1K jobs** ($0.70 Gold+ · **$0 start fee** · **1-job minimum** · filtered-out & closed rows cost **$0**). Free Apify accounts include $5/month credit (up to **5,000 free jobs/month**).
 
