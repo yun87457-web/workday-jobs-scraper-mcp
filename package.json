@@ -1,0 +1,37 @@
+{
+  "name": "workday-jobs-scraper-mcp",
+  "version": "2.1.0",
+  "description": "Fast Go MCP server for 2,687 live Workday career portals (1,471 employers, 371K+ jobs) plus Oracle Cloud HCM, Eightfold, and 12-ATS fallback. USD salaries, 135+ tech tags, >2,000 bypass & SEC/Wikidata firmographics.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "workday-jobs-scraper-mcp": "bin/mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "workday",
+    "workday-jobs",
+    "jobs-api",
+    "careers",
+    "oracle-hcm",
+    "eightfold",
+    "hiring-signals",
+    "salary",
+    "apify"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yun87457-web/workday-jobs-scraper-mcp.git"
+  },
+  "homepage": "https://yun87457-web.github.io/workday-jobs-scraper-mcp/",
+  "mcpName": "io.github.yun87457-web/workday-jobs-scraper-mcp"
+}
