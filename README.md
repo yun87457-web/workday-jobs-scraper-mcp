@@ -1,6 +1,7 @@
 # Workday Jobs Scraper & Global Careers API (v2.1)
 
 [![yun87457-web/workday-jobs-scraper-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/workday-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/workday-jobs-scraper-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/yun87457-web/workday-jobs-scraper-mcp)
 
 **Fast, zero-browser Go Workday careers scraper, 372K+ job global search index, and Streamable HTTP MCP server across 2,687 live Workday portals (1,472 verified employers on `myworkdayjobs.com` & `myworkdaysite.com`) — plus keyless Cross-ATS fallback for Oracle Cloud HCM, Eightfold, and 12 additional ATS platforms.**
 
