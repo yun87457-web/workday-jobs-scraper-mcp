@@ -9,7 +9,7 @@
 - **Run on RapidAPI Hub (REST):** https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api
 - **Live $0 Employer Coverage Checker (1,472 Employers · 2,687 Portals):** https://yun87457-web.github.io/workday-jobs-scraper-mcp/
 - **GitHub & MCP Docs:** https://github.com/yun87457-web/workday-jobs-scraper-mcp
-- **Pricing:** **$1.00 / 1K jobs** ($0.70 Gold+ · **$0 start fee** · **1-job minimum** · filtered-out & closed rows cost **$0**). Free Apify accounts include $5/month credit (up to **5,000 free jobs/month**).
+- **Pricing:** **$0.09 / 1K jobs** ($0.06 Gold+ · **$0.15 / 1K summaries**, $0.10 Gold+ · **$0 start fee** · **1-job minimum** · filtered-out & closed rows cost **$0**). Free Apify accounts include $5/month credit (**55,500+ free jobs/month**).
 
 ![Workday Jobs Scraper v2.1 Benchmark vs Named Apify Competitors](https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png)
 
@@ -35,7 +35,7 @@ Add enterprise job search and hiring intelligence using Workday Jobs Scraper (ht
 
 ## Why Engineers Switch to Ours - Workday Jobs Scraper
 
-1. **Half the Price of $2.00/1K Full-Featured Competitors, Zero Minimum Floor:** **$1.00 / 1K jobs** ($0.70 Gold+, **$0 start fee**, 1-job minimum) vs $2.00/1K full-featured competitors that charge a **$0.40 minimum floor** (`limit >= 200` required) — and lower Gold pricing ($0.70 vs $0.85) plus `$0` start fee vs $1.00/1K URL-only scrapers.
+1. **~95.5% Lower Than $2.00/1K Full-Featured Competitors, Zero Minimum Floor:** **$0.09 / 1K jobs** ($0.06 Gold+, **$0.15 / 1K summaries**, $0.10 Gold+, **$0 start fee**, 1-job minimum) vs $2.00/1K full-featured competitors that charge a **$0.40 minimum floor** (`limit >= 200` required) — and dramatically lower Gold pricing ($0.06 vs $0.85) plus `$0` start fee vs $1.00/1K URL-only scrapers.
 2. **Real-Time Live Speed at 11–25 MB RAM:** Compiled static Go binary on `256 MB` containers (no Chromium/Playwright). Pulls hydrated NVIDIA US engineering roles in **3.6s** (100% salaries, 100% exact dates, 12.0 MB), Walmart `wd504` roles in **3.8s**, Wells Fargo `wd1.myworkdaysite.com` roles in **3.4s**, and Target 100-job bulk pulls in **7.7s** (vs 33.7s–180s timeouts on competing actors).
 3. **Automatic `>2,000` Workday Cap Bypass (Dynamic Multi-Facet Partitioning):** Workday caps standard `/jobs` pagination at 2,000 results. When you request `>2,000` jobs (or `maxItems: 0`), our engine dynamically chooses the highest-granularity Workday facet (e.g. `jobFamilyGroup` on NVIDIA, `Location_Region_State_Province` on Target) with 2-level sub-partitioning for `>2,000` buckets — breaking the 2,000-job ceiling cleanly.
 4. **Global Search Across 372,000+ Live Workday Jobs (`searchAllCompanies: true`):** Omit `companies` completely and filter globally across **1,472 verified Workday employers (2,687 portals)** by title, seniority, department, employment type, visa sponsorship, deterministic geo (`US`, `UK`, `Canada`, `Germany`, `EMEA`, `APAC`, `DACH`, or `"City, State"` like `"Melbourne, FL"` / `"Ontario, California"` with **0% false positives**), and **SEC EDGAR + Wikidata company metadata**, with continuous rolling detail hydration expanding USD salary, 135+ tech tags, and pre-cached `workday/jd/` full descriptions every 2–6 hours.
