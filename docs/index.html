@@ -3,7 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Workday Jobs Scraper — Live Employer Coverage Checker (2,600+ Portals)</title>
+  <title>Workday Jobs Scraper | Live Coverage Checker (2,687 Portals)</title>
+  <meta name="description" content="Check 2,687 live Workday portals (1,472 employers, 380K+ jobs) in under 1ms. Pure Go scraper breaks the 2,000-row cap for $1.00/1K jobs with $0 start fee." />
+  <link rel="canonical" href="https://yun87457-web.github.io/workday-jobs-scraper-mcp/" />
+  <meta property="og:title" content="Workday Jobs Scraper | Live Coverage Checker (2,687 Portals)" />
+  <meta property="og:description" content="Search 2,687 live Workday portals (1,472 employers, 380K+ jobs). Pure Go API breaks the 2,000-row cap with Oracle Cloud HCM and Eightfold fallback." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yun87457-web.github.io/workday-jobs-scraper-mcp/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Workday Jobs Scraper | Live Coverage Checker (2,687 Portals)" />
+  <meta name="twitter:description" content="Search 2,687 live Workday portals (1,472 employers, 380K+ jobs). Copy Apify JSON or MCP prompts in one click." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Workday Jobs Scraper & Global Careers API",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web, Linux, macOS, Windows",
+    "url": "https://yun87457-web.github.io/workday-jobs-scraper-mcp/",
+    "downloadUrl": "https://apify.com/spiky_closet/workday-jobs-scraper",
+    "image": "https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png",
+    "description": "Browserless Go Workday jobs scraper and MCP server covering 2,687 live portals (1,472 employers, 380K+ live jobs) with automatic >2,000-row bypass and Oracle/Eightfold fallback.",
+    "author": {
+      "@type": "Organization",
+      "name": "AdPulse Labs",
+      "url": "https://github.com/yun87457-web/adpulse-mcp-servers"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free $5/mo Apify credit covers up to 5,000 jobs/month ($1.00/1K jobs, $0.70 Gold+, $0 start fee)."
+    },
+    "sameAs": [
+      "https://apify.com/spiky_closet/workday-jobs-scraper",
+      "https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api",
+      "https://api.market/store/adpulse-labs",
+      "https://github.com/yun87457-web/workday-jobs-scraper-mcp",
+      "https://openagentgateway.shop/"
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #0b0f17;
@@ -23,27 +65,34 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 1020px; margin: 0 auto; padding: 36px 20px 64px; }
-    header { margin-bottom: 24px; }
-    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
-    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 48px; }
+    header { margin-bottom: 22px; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: center; margin-bottom: 18px; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    h1 { font-size: 27px; margin: 0 0 8px; letter-spacing: -0.02em; line-height: 1.2; }
+    .sub { color: var(--muted); font-size: 14.5px; margin: 0 0 14px; }
+    .bench { margin: 0; }
+    .bench img {
+      width: 100%; height: auto; display: block; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--card);
+    }
+    .bench figcaption { font-size: 11.5px; color: var(--muted); margin-top: 6px; text-align: right; }
+    .bench figcaption a { color: #93c5fd; text-decoration: none; }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
     .stat {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 10px 14px;
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
     }
     .stat strong { color: #fff; font-size: 16px; display: block; }
-    .search-box {
-      position: relative;
-      margin-bottom: 14px;
-    }
+    .search-box { position: relative; margin-bottom: 12px; }
     input[type="search"] {
       width: 100%;
-      padding: 15px 18px;
-      font-size: 16px;
+      padding: 14px 16px;
+      font-size: 15.5px;
       border-radius: 12px;
       border: 1px solid #2b3a55;
       background: #0f1522;
@@ -51,7 +100,7 @@
       outline: none;
     }
     input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
-    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
     select, button.pill {
       background: var(--card);
       color: var(--text);
@@ -62,7 +111,7 @@
       cursor: pointer;
     }
     button.pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .meta-bar { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .meta-bar { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
     .card {
       background: var(--card);
@@ -104,18 +153,29 @@
     }
     .btn:hover { background: #1f304d; border-color: var(--accent); }
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; }
     .cta {
       display: inline-block;
-      padding: 10px 16px;
-      border-radius: 10px;
+      padding: 9px 14px;
+      border-radius: 9px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13px;
       background: var(--accent);
       color: #fff;
     }
     .cta.secondary { background: var(--card); border: 1px solid var(--border); color: var(--text); }
+    .footer-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-row { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 10px; align-items: center; }
+    .footer-row strong { color: var(--text); font-size: 12.5px; }
+    .footer-links a { color: #93c5fd; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
     .toast {
       position: fixed; bottom: 20px; right: 20px;
       background: #10b981; color: #052e16; font-weight: 600;
@@ -128,17 +188,28 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>Workday Jobs Scraper — Live Coverage Checker</h1>
-      <p class="sub">Instant client-side typeahead across 1,470+ live-verified Workday employers and 2,600+ portals (myworkdayjobs.com + myworkdaysite.com), plus keyless Oracle Cloud HCM, Eightfold, and 12-ATS fallback. Type any company name, ticker, domain, or industry to verify coverage and copy a ready-to-run Apify JSON or MCP prompt.</p>
-      <div class="stats" id="stats">
-        <div class="stat"><strong id="st-emp">—</strong>Verified Employers</div>
-        <div class="stat"><strong id="st-sites">—</strong>Live Workday Portals</div>
-        <div class="stat"><strong id="st-jobs">—</strong>Live Open Jobs</div>
-        <div class="stat"><strong id="st-updated">—</strong>Last Verified (UTC)</div>
+      <div class="hero">
+        <div>
+          <h1>Workday Jobs Scraper: Live Coverage Checker</h1>
+          <p class="sub">Workday cuts off pagination at 2,000 rows and rivals bill a $0.40 floor. This Go API breaks the 2,000 cap across 2,687 live portals (1,472 employers, 380K+ jobs) plus Oracle Cloud HCM and Eightfold fallback.</p>
+          <div class="cta-row">
+            <a class="cta" href="https://apify.com/spiky_closet/workday-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($1.00/1K, $0 Start)</a>
+            <a class="cta secondary" href="https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api" target="_blank" rel="noopener">RapidAPI</a>
+            <a class="cta secondary" href="https://github.com/yun87457-web/workday-jobs-scraper-mcp" target="_blank" rel="noopener">GitHub &amp; MCP</a>
+          </div>
+        </div>
+        <figure class="bench">
+          <a href="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png" alt="Workday Jobs Scraper v2.1 benchmark vs named Apify competitors" />
+          </a>
+          <figcaption>Measured Apify benchmark chart. <a href="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/workday-jobs-v21-comparison.png" target="_blank" rel="noopener">Open full PNG</a></figcaption>
+        </figure>
       </div>
-      <div class="cta-row">
-        <a class="cta" href="https://apify.com/spiky_closet/workday-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($1.00/1K · $0.70 Gold)</a>
-        <a class="cta secondary" href="https://github.com/yun87457-web/workday-jobs-scraper-mcp" target="_blank" rel="noopener">GitHub &amp; MCP Docs</a>
+      <div class="stats" id="stats">
+        <div class="stat"><strong id="st-emp">-</strong>Snapshot Employers</div>
+        <div class="stat"><strong id="st-sites">-</strong>Live Workday Portals</div>
+        <div class="stat"><strong id="st-jobs">-</strong>Portal Job Count</div>
+        <div class="stat"><strong id="st-updated">-</strong>Last Verified (UTC)</div>
       </div>
     </header>
 
@@ -150,9 +221,9 @@
       <button class="pill" id="btn-public">SEC Public Only</button>
       <select id="sel-industry"><option value="">All Industries</option></select>
       <select id="sel-sort">
-        <option value="jobs">Sort: Open Jobs (High → Low)</option>
-        <option value="emp">Sort: Employees (High → Low)</option>
-        <option value="name">Sort: Name (A → Z)</option>
+        <option value="jobs">Sort: Open Jobs (High to Low)</option>
+        <option value="emp">Sort: Employees (High to Low)</option>
+        <option value="name">Sort: Name (A to Z)</option>
       </select>
     </div>
 
@@ -162,6 +233,26 @@
     </div>
 
     <div class="grid" id="grid"></div>
+
+    <footer class="footer-links">
+      <div class="footer-row">
+        <strong>Also Available On:</strong>
+        <a href="https://apify.com/spiky_closet/workday-jobs-scraper" target="_blank" rel="noopener">Apify</a>
+        <a href="https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api" target="_blank" rel="noopener">RapidAPI</a>
+        <a href="https://api.market/store/adpulse-labs" target="_blank" rel="noopener">API.market</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers/blob/main/docs/o11-gateway.md#workday" target="_blank" rel="noopener">o11 Docs</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers" target="_blank" rel="noopener">AdPulse Labs Hub</a>
+        <a href="https://openagentgateway.shop/" target="_blank" rel="noopener">openagentgateway.shop</a>
+      </div>
+      <div class="footer-row">
+        <strong>More Coverage Checkers:</strong>
+        <a href="https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/">Greenhouse (5,642)</a>
+        <a href="https://yun87457-web.github.io/ashby-jobs-scraper-mcp/">Ashby (3,683 public)</a>
+        <a href="https://yun87457-web.github.io/lever-jobs-scraper-mcp/">Lever US+EU (1,663)</a>
+        <a href="https://yun87457-web.github.io/linkedin-jobs-scraper-mcp/">LinkedIn 4-ATS (12,548 live)</a>
+      </div>
+      <div>Independent tool by AdPulse Labs. Not affiliated with Workday, Oracle, Eightfold, or any listed employer. Static JSON snapshot; live API indexes 1,472 employers and 380K+ jobs.</div>
+    </footer>
   </div>
   <div class="toast" id="toast">Copied to clipboard</div>
 
