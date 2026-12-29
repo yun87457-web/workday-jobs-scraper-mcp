@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-rolesignal-workday-jobs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n community node for detecting Workday career boards, querying normalized enterprise jobs with USD salaries, and screening hiring signals via RapidAPI.",
   "keywords": [
     "n8n-community-node-package",
