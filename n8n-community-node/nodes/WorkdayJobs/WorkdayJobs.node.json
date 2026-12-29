@@ -1,0 +1,21 @@
+{
+  "node": "n8n-nodes-rolesignal-workday-jobs.workdayJobs",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Sales",
+    "Data & Storage"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://rapidapi.com/HYunLe/api/workday-jobs-scraper-global-careers-api"
+      }
+    ]
+  }
+}

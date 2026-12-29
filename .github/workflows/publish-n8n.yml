@@ -1,0 +1,35 @@
+name: Publish n8n Community Node
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'n8n-v*'
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: n8n-community-node
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+      - name: Pin npm version tested with scan-community-package and provenance
+        run: npm install -g npm@11.20.0 && npm --version
+      - name: Install dependencies
+        run: npm ci
+      - name: Build
+        run: npm run build
+      - name: Lint
+        run: npm run lint
+      - name: Static security scan
+        run: npx @n8n/scan-community-package .
+      - name: Publish to npm with OIDC trusted publishing
+        run: npm publish --provenance --access public
