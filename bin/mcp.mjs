@@ -11,7 +11,7 @@
 import readline from "node:readline";
 
 const SERVER_NAME = "workday-jobs-scraper-mcp";
-const SERVER_VERSION = "2.1.1";
+const SERVER_VERSION = "2.1.2";
 const APIFY_MCP_URL =
   process.env.MCP_ENDPOINT_OVERRIDE ||
   "https://spiky-closet--workday-jobs-scraper.apify.actor/mcp";
