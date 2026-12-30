@@ -1,7 +1,7 @@
 {
   "name": "workday-jobs-scraper-mcp",
   "version": "2.1.1",
-  "description": "Fast Go MCP server for 2,687 live Workday career portals (1,472 employers, 372K+ jobs) plus Oracle Cloud HCM, Eightfold, and 12-ATS fallback. USD salaries, 135+ tech tags, >2,000 bypass & SEC/Wikidata firmographics.",
+  "description": "Fast Go MCP server for 2,687 live Workday career portals (1,472 employers, 380K+ jobs) plus Oracle Cloud HCM, Eightfold, and 12-ATS fallback. USD salaries, 135+ tech tags, >2,000 bypass & SEC/Wikidata firmographics.",
   "type": "module",
   "license": "MIT",
   "bin": {
